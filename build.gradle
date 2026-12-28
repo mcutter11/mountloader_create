@@ -1,0 +1,9 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.107'
+}
+version = '1.0-mc1.21.1'
+group = 'dev.mountloader'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge { version = '21.1.228' }
+dependencies { compileOnly fileTree(dir: 'libs', include: ['*.jar']) }

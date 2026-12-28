@@ -1,0 +1,6 @@
+{
+ "block.mountloader.autoloader":"Cannon Mount Autoloader",
+ "mountloader.configuration.title":"Cannon Mount Autoloader",
+ "mountloader.configuration.cooldownSeconds":"Reload cooldown (seconds)",
+ "mountloader.configuration.cooldownSeconds.tooltip":"Wait 1 to 600 seconds between loads. The server controls this for all players."
+}

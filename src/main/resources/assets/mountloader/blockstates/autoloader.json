@@ -1,0 +1,8 @@
+{"variants":{
+ "facing=north":{"model":"mountloader:block/autoloader"},
+ "facing=east":{"model":"mountloader:block/autoloader","y":90},
+ "facing=south":{"model":"mountloader:block/autoloader","y":180},
+ "facing=west":{"model":"mountloader:block/autoloader","y":270},
+ "facing=up":{"model":"mountloader:block/autoloader","x":270},
+ "facing=down":{"model":"mountloader:block/autoloader","x":90}
+}}
